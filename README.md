@@ -1,8 +1,8 @@
 # 2027 质量安全校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的质量安全方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **165** 个，每天自动更新。
+最近 30 天企业官网新发布的质量安全方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **166** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>165</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">锦鲤求职 · 质量安全校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>166</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">锦鲤求职 · 质量安全校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">
@@ -30,20 +30,26 @@
 
 ## 目录
 
-- [质量管理/测试工程师](#质量管理测试工程师)（67）
-- [质检员](#质检员)（28）
+- [质量管理/测试工程师](#质量管理测试工程师)（68）
+- [质检员](#质检员)（29）
 - [生产安全员](#生产安全员)（16）
-- [体系工程师](#体系工程师)（15）
-- [可靠度工程师](#可靠度工程师)（12）
-- [汽车质量工程师](#汽车质量工程师)（10）
-- [计量工程师](#计量工程师)（8）
-- [失效分析工程师](#失效分析工程师)（2）
-- [其他](#其他)（7）
+- [体系工程师](#体系工程师)（14）
+- [可靠度工程师](#可靠度工程师)（11）
+- [汽车质量工程师](#汽车质量工程师)（9）
+- [计量工程师](#计量工程师)（6）
+- [失效分析工程师](#失效分析工程师)（3）
+- [其他](#其他)（10）
 
 ## 质量管理/测试工程师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国家用电器研究院** | **[检测工程师](https://jinliqiuzhi.com/jobs/1224716.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[检测工程师](https://jinliqiuzhi.com/jobs/1224715.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[检测工程师](https://jinliqiuzhi.com/jobs/1224713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-24 | — |
+| **西安高压电器研究院常州** | **[试验工程师](https://jinliqiuzhi.com/jobs/1224820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-12-24 | — |
+| **株洲硬质合金集团** | **[材料工艺工程师](https://jinliqiuzhi.com/jobs/1224009.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 株洲 | 2026-12-24 | — |
+| ↳ | **[材料工艺工程师](https://jinliqiuzhi.com/jobs/1223853.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 株洲 | 2026-12-24 | — |
 | **中国联合重型燃气轮机技术** | **[检测与评估岗](https://jinliqiuzhi.com/jobs/1222004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
 | ↳ | **[动态测试技术](https://jinliqiuzhi.com/jobs/1221992.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
 | **伊利** | **[伊利2027届校招-质量专训生（冷饮合肥）](https://jinliqiuzhi.com/jobs/1219564.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-12-22 | — |
@@ -76,7 +82,7 @@
 | **国轩高科** | **[质量管培生（外籍）(J16814)](https://jinliqiuzhi.com/jobs/1203798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-10 | — |
 | **斯凯孚** | **[客户质量工程师（北京）](https://jinliqiuzhi.com/jobs/1202163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、大连 | 2026-12-10 | — |
 | ↳ | **[客户质量工程师（大连）](https://jinliqiuzhi.com/jobs/1202162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 大连、北京 | 2026-12-10 | — |
-| **远景科技集团** | **[培训生-验证工程师-中国/江苏/无锡市/江阴市](https://jinliqiuzhi.com/jobs/1201065.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-09 | — |
+| **远景动力** | **[培训生-验证工程师](https://jinliqiuzhi.com/jobs/1201065.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-09 | — |
 | **中国市政工程华北设计研究总院** | **[燃气具检测岗（天津本部）——2027届应届毕业生](https://jinliqiuzhi.com/jobs/1199464.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-09 | — |
 | **翰森制药** | **[出口QA工程师（硕士）(J17177)](https://jinliqiuzhi.com/jobs/1197589.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 常州 | 2026-12-08 | — |
 | **东方电子** | **[电气测试工程师](https://jinliqiuzhi.com/jobs/1196560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-12-08 | — |
@@ -104,18 +110,14 @@
 | ↳ | **[硬件测试工程师](https://jinliqiuzhi.com/jobs/1182310.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 青岛 | 2026-11-30 | — |
 | **庆安集团** | **[（2027校招）质量工程师(J10109)](https://jinliqiuzhi.com/jobs/1179329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-11-27 | — |
 | **SGS中国** | **[玩具物理技术支持工程师](https://jinliqiuzhi.com/jobs/1178371.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-11-27 | — |
-| **雄安科学园发展集团** | **[试验工程师](https://jinliqiuzhi.com/jobs/1173616.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-27 | — |
 | **申菱环境** | **[质量工程师（高州）](https://jinliqiuzhi.com/jobs/1193353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 茂名 | 2026-11-27 | — |
 | **齐物科技** | **[供应链类工程师（工艺品质方向）](https://jinliqiuzhi.com/jobs/1176413.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-11-26 | — |
-| **航天行云科技** | **[通信测试技能岗](https://jinliqiuzhi.com/jobs/1171938.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-11-26 | — |
-| **安徽江汽物流** | **[质量管理专员（校园招聘）](https://jinliqiuzhi.com/jobs/1170296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-11-25 | — |
-| **法雷奥新能源汽车** | **[2027校招-验证测试工程师](https://jinliqiuzhi.com/jobs/1171204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-11-25 | — |
-| **软通动力** | **[硬件测试工程师](https://jinliqiuzhi.com/jobs/1171112.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-11-25 | — |
 
 ## 质检员
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **金鹭** | **[检测技师(J10757)](https://jinliqiuzhi.com/jobs/1225019.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 厦门 | 2026-12-24 | — |
 | **湖北三江航天红阳机电** | **[机械检验工](https://jinliqiuzhi.com/jobs/1221711.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 孝感 | 2026-12-21 | — |
 | ↳ | **[机械检验工](https://jinliqiuzhi.com/jobs/1221587.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 孝感 | 2026-12-21 | — |
 | **云南锡业新材料** | **[取制样工](https://jinliqiuzhi.com/jobs/1217741.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 郴州 | 2026-12-21 | — |
@@ -149,6 +151,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **苏州现代货箱码头** | **[安全管理员](https://jinliqiuzhi.com/jobs/1224817.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 苏州 | 2026-12-24 | — |
+| **陕建股份** | **[安全员](https://jinliqiuzhi.com/jobs/1224134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | — | 2026-12-24 | — |
 | **河钢股份** | **[安全生产科科员](https://jinliqiuzhi.com/jobs/1221078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 衡水 | 2026-12-22 | — |
 | **连云港新东方国际货柜码头** | **[安全班安全监督岗](https://jinliqiuzhi.com/jobs/1219673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 连云港 | 2026-12-22 | — |
 | ↳ | **[安全班安全监督岗](https://jinliqiuzhi.com/jobs/1219644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 连云港 | 2026-12-22 | — |
@@ -162,9 +166,7 @@
 | ↳ | **[安全工程师](https://jinliqiuzhi.com/jobs/1182468.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 厦门 | 2026-11-30 | — |
 | **中核江西矿业** | **[中核江西矿业-安全管理岗(J31619)](https://jinliqiuzhi.com/jobs/1178921.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 衢州、南昌 | 2026-11-27 | — |
 | ↳ | **[中核江西矿业-安全管理岗(J31619)](https://jinliqiuzhi.com/jobs/1178913.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 衢州、南昌 | 2026-11-27 | — |
-| **雄安科学园发展集团** | **[安全管理岗](https://jinliqiuzhi.com/jobs/1173609.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | — | 2026-11-27 | — |
 | **成都交投航空投资集团** | **[安全技术管理岗(航投集团)](https://jinliqiuzhi.com/jobs/1175104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | 成都 | 2026-11-26 | — |
-| **中冶天工集团** | **[安全管理岗](https://jinliqiuzhi.com/jobs/1172551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E7%94%9F%E4%BA%A7%E5%AE%89%E5%85%A8%E5%91%98)** | — | 2026-11-25 | — |
 
 ## 体系工程师
 
@@ -184,7 +186,6 @@
 | **国投种业科技** | **[种子质量管理岗](https://jinliqiuzhi.com/jobs/1196824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-08 | — |
 | **哈电集团重型装备** | **[质量员](https://jinliqiuzhi.com/jobs/1191896.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 秦皇岛 | 2026-12-04 | — |
 | **阿里巴巴** | **[盒马星管培生（食品安全方向）](https://jinliqiuzhi.com/jobs/1187171.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-01 | — |
-| **中航通飞华南飞机工业** | **[标准规划岗](https://jinliqiuzhi.com/jobs/1172638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 珠海 | 2026-11-25 | — |
 
 ## 可靠度工程师
 
@@ -201,7 +202,6 @@
 | ↳ | **[核理化院-质量特性评估技术岗(J31635)](https://jinliqiuzhi.com/jobs/1183413.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-11-30 | — |
 | ↳ | **[核理化院-质量特性评估技术岗(J31635)](https://jinliqiuzhi.com/jobs/1183390.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-11-30 | — |
 | **庆安集团** | **[（2027校招）可靠性工程师(J10110)](https://jinliqiuzhi.com/jobs/1179330.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-11-27 | — |
-| **ICRD上海集成电路研发中心** | **[可靠性测试助理工程师（2027届校招）](https://jinliqiuzhi.com/jobs/1173022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-25 | — |
 
 ## 汽车质量工程师
 
@@ -216,7 +216,6 @@
 | **零跑汽车** | **[校招-质量助理工程师(J18589)](https://jinliqiuzhi.com/jobs/1201295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-12-09 | — |
 | **江苏永鼎** | **[质量工程师（线束）](https://jinliqiuzhi.com/jobs/1192725.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-04 | — |
 | **中国重汽集团柳州运力专用汽车** | **[质量工程师（柳州运力）](https://jinliqiuzhi.com/jobs/1177418.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 柳州 | 2026-11-27 | — |
-| **上汽集团** | **[供应商质量管理（2027届校招）](https://jinliqiuzhi.com/jobs/1171371.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-25 | — |
 
 ## 计量工程师
 
@@ -228,13 +227,12 @@
 | **中微公司** | **[量测实验室技术员](https://jinliqiuzhi.com/jobs/1198635.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-08 | — |
 | **上海金鹏源辐照技术** | **[工艺技术员](https://jinliqiuzhi.com/jobs/1188536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-02 | — |
 | **天孚通信** | **[【2027届应届生】量测工程师](https://jinliqiuzhi.com/jobs/1191415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-01 | — |
-| **北京航天新立科技** | **[计量检测技术](https://jinliqiuzhi.com/jobs/1172458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-25 | — |
-| ↳ | **[计量检测技术](https://jinliqiuzhi.com/jobs/1171944.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-25 | — |
 
 ## 失效分析工程师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国家用电器研究院** | **[失效分析工程师](https://jinliqiuzhi.com/jobs/1224714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-24 | — |
 | **北京北方华创微电子装备** | **[北方华创微电子-失效助理工程师-2027届校园招聘 (J16627)](https://jinliqiuzhi.com/jobs/1215084.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
 | **安克创新** | **[Failure Analysis Engineer - New Grad](https://jinliqiuzhi.com/jobs/1183915.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-02 | — |
 
@@ -242,6 +240,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **东方日升** | **[消防系统工程师](https://jinliqiuzhi.com/jobs/1225107.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 宁波 | 2026-12-24 | — |
+| **中国家用电器研究院** | **[标准化工程师](https://jinliqiuzhi.com/jobs/1224712.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 北京 | 2026-12-24 | — |
+| **中建五洲工程装备** | **[安全管理岗](https://jinliqiuzhi.com/jobs/1223882.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 南京 | 2026-12-24 | — |
 | **河钢股份** | **[品管科科员](https://jinliqiuzhi.com/jobs/1221082.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 衡水 | 2026-12-22 | — |
 | **多伦县伊利乳业** | **[质量专训生](https://jinliqiuzhi.com/jobs/1220595.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 锡林郭勒 | 2026-12-22 | — |
 | **中理检验** | **[大宗质量管理专员](https://jinliqiuzhi.com/jobs/1215094.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=other)** | 北京、广州 | 2026-12-18 | — |
