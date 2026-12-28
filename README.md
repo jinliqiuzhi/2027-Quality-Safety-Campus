@@ -1,8 +1,8 @@
 # 2027 质量安全校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的质量安全方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **157** 个，每天自动更新。
+最近 30 天企业官网新发布的质量安全方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **156** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>157</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">锦鲤求职 · 质量安全校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>156</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">锦鲤求职 · 质量安全校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_campus">
@@ -36,7 +36,7 @@
 - [体系工程师](#体系工程师)（14）
 - [可靠度工程师](#可靠度工程师)（10）
 - [汽车质量工程师](#汽车质量工程师)（8）
-- [计量工程师](#计量工程师)（6）
+- [计量工程师](#计量工程师)（5）
 - [失效分析工程师](#失效分析工程师)（2）
 - [其他](#其他)（9）
 
@@ -217,7 +217,6 @@
 | **中国联合重型燃气轮机技术** | **[计量技术](https://jinliqiuzhi.com/jobs/1221991.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
 | **特宝生物** | **[27校招-仪器管理专员](https://jinliqiuzhi.com/jobs/1209529.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 厦门 | 2026-12-15 | — |
 | **零跑汽车** | **[校招-尺寸助理工程师(J18602)](https://jinliqiuzhi.com/jobs/1205700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 金华 | 2026-12-10 | — |
-| **中微公司** | **[量测实验室技术员](https://jinliqiuzhi.com/jobs/1198635.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-08 | — |
 | **上海金鹏源辐照技术** | **[工艺技术员](https://jinliqiuzhi.com/jobs/1188536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-02 | — |
 | **天孚通信** | **[【2027届应届生】量测工程师](https://jinliqiuzhi.com/jobs/1191415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_campus&utm_content=%E8%AE%A1%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-01 | — |
 
